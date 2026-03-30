@@ -12,6 +12,10 @@ An MCP server that gives AI agents fast access to verified EVM chain information
 - **Flexible Search**: Case-insensitive keyword matching using regex for `getChainsByKeyword`.
 - **Structured Output**: Markdown responses with tabulated `rpc` and `explorers` for readability.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-chainlist-mcp).
+
 ## Installation
 
 ### Prerequisites
